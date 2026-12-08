@@ -227,15 +227,3 @@ SA përputhet pothuajse me teorinë. Beam rritet më ngadalë se O(B·n²): shpj
 | `experiments.py`, `complexity.py` | Eksperimentet dhe matja e kompleksitetit |
 | `test_basic.py` | Testet automatike |
 | `results/` | Tabelat, grafikët dhe fotot e rezultateve |
-
----
-
-## Kufizime
-
-- Modeli është **2D** dhe i thjeshtuar. 3D do të ishte më afër realitetit, por kërkon shumë më tepër llogaritje.
-- Matrica 20×20 është **didaktike**, jo empirike. Energjitë e saj kanë kuptim vetëm për krahasimin mes algoritmeve.
-- Rezultatet bazohen në **3 ekzekutime me 3 sekonda** secili, ndaj vetëm ndryshimet e mëdha janë të besueshme.
-- **Asnjë algoritëm nuk garanton optimumin.** Te S8 asnjëri nuk arriti -42.
-- Termi **E_collision** nuk drejton kërkimin, sepse përplasjet refuzohen ose riparohen.
-- Faza e dytë e hibridit është zgjedhje kandidatësh, jo Beam Search i plotë.
-- Programi parashikon formën e një sekuence të dhënë dhe nuk projekton sekuenca të reja.
